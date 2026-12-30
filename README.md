@@ -1,4 +1,4 @@
-2026-11-19
+2026年12月30日
 # mimotion
 
 ![ 刷步数](https://github.com/TonyJiangWJ/mimotion/actions/workflows/run.yml/badge.svg)
